@@ -16,7 +16,7 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - name: Generate Project
+      - name: Generate Full Project
         run: |
           mkdir -p app/src/main/java/com/nexus/drive/ui
           mkdir -p app/src/main/java/com/nexus/drive/service
@@ -234,7 +234,7 @@ jobs:
                       layoutParams = LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.MATCH_PARENT)
                   }
 
-                  // SIDEBAR KIRI
+                  // SIDEBAR
                   val side = LinearLayout(context).apply {
                       orientation = VERTICAL
                       setBackgroundColor(0xFF171418.toInt())
@@ -255,7 +255,7 @@ jobs:
                       }
                   root.addView(side)
 
-                  // MAIN AREA
+                  // MAIN
                   val main = LinearLayout(context).apply {
                       orientation = VERTICAL
                       layoutParams = LayoutParams(0, LayoutParams.MATCH_PARENT, 1f)
@@ -434,4 +434,5 @@ jobs:
                       textSize = 16f
                       setTextColor(colorText)
                       setPadding(0, 16, 0, 0)
-          }
+                  })
+   
